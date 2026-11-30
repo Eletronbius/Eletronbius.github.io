@@ -72,7 +72,7 @@ TL;DR
 
 If you're a nerd about <abbr title="Core Web Vitals">CWV</abbr> we've improved all of those metrics some by a great amount, which you can look below at the images. 
 More statistics for nerds:
-- `Loading time` became 31% even on the first load of the website before content was cached
+- `Loading time` became 31% faster even on the first load of the website before content was cached
 - `Navigation between pages` with the use of the techniques mentioned above the navigation was on average and on most cases less than 100ms
 - `Speed Index` increased by 47% which improves User Experience leading to better Bounce Rates on Users
 - <span class="spoiler solid">due to bad documentation on perfomance tests thats the information I had documented but I've tested exhaustively perfomance</span>
