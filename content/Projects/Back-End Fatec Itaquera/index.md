@@ -43,7 +43,7 @@ I developed the microservice responsible for managing the Extensions section of 
 The stack used in development was pure PHP due to some constraints <span class="spoiler">(if you're curious about them, I suggest checking out [this](@/Projects/Front-End%20Fatec%20Itaquera/index.md) project)</span>; simplifying a diagram of what this type of communication looks like would be:
 
 <figure>
-{{ image(url="diagram.png", alt="simple diagram", no_hover=true) }}
+<image url="diagram.png" alt="simple diagram" no_hover={true} />
   <figcaption>A simple diagram representing an overview of how things look</figcaption>
 </figure>
 

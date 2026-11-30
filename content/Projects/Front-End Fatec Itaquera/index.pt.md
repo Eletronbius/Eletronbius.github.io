@@ -33,7 +33,7 @@ Dada a tarefa, nossas restrições e razões. Qual foi a abordagem para **resolv
 À medida que analisamos o site e desenhamos a arquitetura de informação que consideramos mais útil, desenvolvemos nosso primeiro protótipo e definimos como a barra de navegação ficaria (pelo menos como organizaríamos a informação).
 
 <figure>
-{{ image(url="firstprototype.PNG", alt="Este é um exemplo de imagem") }}
+<image url="firstprototype.PNG" alt="Este é um exemplo de imagem" no_hover={true} />
   <figcaption>Como era a página inicial do nosso primeiro protótipo</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ Enquanto meus colegas trabalhavam na estilização e na coleta de informações 
 A solução foi baseada no evento [hashchange](https://developer.mozilla.org/en-US/docs/Web/API/Window/hashchange_event) do navegador, que funciona melhor do que detectar [urlChange](https://developer.mozilla.org/en-US/docs/Web/API/Navigation/navigate_event). Portanto, a navegação era baseada em hashchange: quando o usuário clica para navegar para outra página, o navegador apenas altera o hash, e isso é detectado pelo framework, que então muda o conteúdo.
 
 <figure>
-{{ image(url="example.png", alt="representação visual") }}
+<image url="example.png" alt="representação visual" no_hover={true} />
   <figcaption>Uma representação visual de como seria</figcaption>
 </figure>
 
@@ -85,14 +85,14 @@ Bem, diante de todas as restrições e desafios, o projeto foi um sucesso e foi 
 
 ### Antes
 <figure>
-{{ image(url="CWVold.png", alt="site antigo", no_hover=true) }}
-  <figcaption>CWV do site antigo</figcaption>
+<image url="CWVold.png" alt="old website" no_hover={true} />
+  <figcaption>CWV do antigo website</figcaption>
 </figure>
 
-### Depois
+### After
 <figure>
-{{ image(url="CWVnew.png", alt="site novo", no_hover=true) }}
-  <figcaption>CWV do novo site</figcaption>
+<image url="CWVnew.png" alt="old website" no_hover={true} />
+  <figcaption>CWV do novo website</figcaption>
 </figure>
 
 Não vou detalhar cada uma dessas métricas neste artigo porque não acho que, neste ponto, você seja alguém que nunca ouviu falar sobre elas. Mas, se você não estiver familiarizado com <abbr title="Core Web Vitals">CWV</abbr>, não se preocupe: aqui estão os links que você precisa se estiver interessado em entender o que essas métricas significam:

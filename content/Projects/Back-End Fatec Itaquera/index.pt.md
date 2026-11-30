@@ -43,7 +43,7 @@ Desenvolvi o microsserviço responsável por gerenciar a seção de Extensões d
 A stack usada no desenvolvimento foi PHP puro devido a algumas restrições <span class="spoiler">(se você estiver curioso sobre elas, sugiro conferir [este](@/Projects/Front-End%20Fatec%20Itaquera/index.md) projeto)</span>; simplificando, um diagrama desse tipo de comunicação seria:
 
 <figure>
-{{ image(url="diagram.png", alt="simple diagram", no_hover=true) }}
+<image url="diagram.png" alt="simple diagram" no_hover={true} />
   <figcaption>Um diagrama simples representando uma visão geral de como as coisas funcionam</figcaption>
 </figure>
 

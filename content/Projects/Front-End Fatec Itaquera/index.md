@@ -33,7 +33,7 @@ Given the Task and our constraints and reasons. What was the approach to **solve
 As we analyzed the website and designed the information architecture we found to be the most usable, we developed our first prototype and set how our navigation bar would look like (at least how we would organize the information).
 
 <figure>
-{{ image(url="firstprototype.PNG", alt="This is an image") }}
+<image url="firstprototype.PNG" alt="This is an image" no_hover={true} />
   <figcaption>What the homepage of our first prototype looked like</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ While my colleagues worked on stylization and gathering the information from the
 The solution was based on the [hashchange](https://developer.mozilla.org/en-US/docs/Web/API/Window/hashchange_event) event of the browser which works better than detecting [urlChange](https://developer.mozilla.org/en-US/docs/Web/API/Navigation/navigate_event). So the navigation was based off hashchange, when the user clicks to navigate to other page the browser would only change its hash then it would get detected by the framework and it would change its content.
 
 <figure>
-{{ image(url="example.png", alt="visual representation") }}
+<image url="example.png" alt="visual representation" no_hover={true} />
   <figcaption>A visual representation of how it would look like</figcaption>
 </figure>
 
@@ -85,13 +85,13 @@ Well due to all constraints and challenges the project was a success and was suc
 
 ### Before
 <figure>
-{{ image(url="CWVold.png", alt="old website", no_hover=true) }}
+<image url="CWVold.png" alt="old website" no_hover={true} />
   <figcaption>CWV of the old website</figcaption>
 </figure>
 
 ### After
 <figure>
-{{ image(url="CWVnew.png", alt="old website", no_hover=true) }}
+<image url="CWVnew.png" alt="old website" no_hover={true} />
   <figcaption>CWV of the new website</figcaption>
 </figure>
 
